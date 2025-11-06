@@ -1,0 +1,17 @@
+{
+  "name": "githubactions-codespace",
+  "version": "1.0.0",
+  "description": "CI/CD with GitHub Actions - University of Suffolk DevOps Lab 3",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "jest",
+    "build": "echo 'Building project...'"
+  },
+  "keywords": ["GitHub Actions", "CI/CD", "Node.js", "DevOps"],
+  "author": "S320715",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
